@@ -217,6 +217,32 @@ section {
     font-size: 1.5rem;
 }
 
+.origin-countries {
+    margin-top: 1.5rem;
+}
+
+.country-group {
+    margin-bottom: 1.2rem;
+    padding: 1rem;
+    background: #f9f6f3;
+    border-radius: 8px;
+    border-left: 3px solid #D2691E;
+}
+
+.country-group h4 {
+    color: #8B4513;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.country-group p {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin: 0;
+}
+
 .contact {
     background: #f8f9fa;
 }
